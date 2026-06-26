@@ -87,7 +87,7 @@
     "eslint-plugin-unused-imports": "^4.4.1"
   },
   "peerDependencies": {
-    "typescript": "^5",
+    "typescript": "^6.0.0",
     "react": "^19.0.0",
     "react-dom": "^19.0.0"
   },
